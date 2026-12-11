@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Light theme only. */
+:root {
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+@utility btn-base {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-surface shadow-xs;
+  }
+  .btn-primary {
+    @apply btn-base bg-primary text-white hover:bg-primary-dark;
+  }
+  .btn-secondary {
+    @apply btn-base border border-line bg-surface text-ink hover:bg-canvas;
+  }
+  .btn-icon {
+    @apply inline-flex size-8 shrink-0 items-center justify-center rounded-md text-muted hover:bg-canvas hover:text-ink disabled:cursor-not-allowed disabled:opacity-30;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm placeholder:text-muted/70;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium;
+  }
+}
