@@ -97,7 +97,7 @@ flowchart LR
 ```
 
 - **File processing runs in the browser** with Canvas, pdf-lib, PDF.js, ExcelJS, Tesseract.js and JSZip.
-- **The server only talks to Gemini** (`src/app/api/ai/*`). Requests are same-origin only, size-limited and rate-limited. Models are `gemini-3.5-flash-lite` first and `gemini-3.8-flash` as fallback, each with a 45-second limit.
+- **The server only talks to Gemini** (`src/app/api/ai/*`). Requests are same-origin only, size-limited and rate-limited. Models are `gemini-3.5-flash-lite` first and `gemini-3.8-flash` as fallback. A stalled request is retried once, an overloaded one gets a second round, and a quota error is reported straight away.
 - **Plans are validated before they run** (`src/lib/workflow/validate.ts`): known operations only, options checked against a schema, file types matched, at most 8 steps.
 - **Money maths uses whole minor units** (cents), never floating point.
 
@@ -148,6 +148,9 @@ Checked in a real browser against a production build:
 - Edge cases covered by tests or manual runs: transparent PNG to JPG, SVG with a script, 24-megapixel photos, 30-page PDFs with cancel, spreadsheets with formulas, dates and duplicate headers, CSV formula injection, leading zeros, and duplicate file names in ZIPs.
 - The AI flows ran end to end on the real Gemini API with made-up documents, including a document that tries to give the model instructions.
 - Security headers, same-origin checks, request-size limits and rate limiting on the API routes; the key never reaches the browser.
+- Accessibility: every page has one heading level 1, labelled controls, named buttons and links, visible keyboard focus, and text contrast of at least 4.5:1. Errors are announced as alerts.
+- Phones: no sideways scrolling on any page at 375 px and 320 px, a menu drawer that closes on Escape, and tap targets of at least 32 px for links and buttons.
+- AI failure modes were tested with a stand-in Gemini server: overloaded (503), quota (429), stalled responses, and an unavailable model.
 
 ## Limits to know about
 

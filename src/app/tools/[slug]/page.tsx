@@ -43,7 +43,7 @@ export default async function ToolPage({ params }: PageProps<"/tools/[slug]">) {
   return (
     <div className="space-y-8">
       <header>
-        <Link href={`/tools/${parent.id}`} className="text-sm text-primary hover:underline">{parent.title}</Link>
+        <Link href={`/tools/${parent.id}`} className="inline-block py-1.5 text-sm text-primary hover:underline">{parent.title}</Link>
         <h1 className="mt-1 text-2xl font-semibold">{tool.title}</h1>
         <p className="mt-1 text-muted">{tool.description}</p>
         <p className="mt-3 flex items-start gap-2 text-sm text-muted">

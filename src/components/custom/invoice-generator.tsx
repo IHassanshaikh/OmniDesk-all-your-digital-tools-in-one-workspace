@@ -98,9 +98,9 @@ export function InvoiceGenerator() {
   );
 
   return (
-    <div className="grid items-start gap-6 xl:grid-cols-2">
+    <div className="grid grid-cols-1 items-start gap-6 xl:grid-cols-2">
       <form className="card space-y-5 p-4" onSubmit={(e) => e.preventDefault()}>
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           <label className="block">
             <span className="label">Document</span>
             <select className="input" value={draft.type} onChange={(e) => set({ type: e.target.value as DocumentType })}>
@@ -125,7 +125,7 @@ export function InvoiceGenerator() {
           {kind.dateTwo && text(kind.dateTwo, "dateTwo", "date")}
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <label className="block">
             <span className="label">Your business</span>
             <textarea className="input min-h-24" placeholder={"Business name\nAddress\nEmail, phone"} value={draft.business} onChange={(e) => set({ business: e.target.value })} />
@@ -141,7 +141,7 @@ export function InvoiceGenerator() {
           <div className="flex items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             {draft.logo && <img src={draft.logo} alt="Your logo" className="h-10 max-w-32 object-contain" />}
-            <input type="file" accept=".png,.jpg,.jpeg,.webp,.svg" aria-label="Choose a logo" className="text-sm" onChange={(e) => { void chooseLogo(e.target.files?.[0]); e.target.value = ""; }} />
+            <input type="file" accept=".png,.jpg,.jpeg,.webp,.svg" aria-label="Choose a logo" className="block w-full min-w-0 max-w-full text-sm" onChange={(e) => { void chooseLogo(e.target.files?.[0]); e.target.value = ""; }} />
             {draft.logo && <button type="button" className="btn-secondary" onClick={() => set({ logo: "" })}>Remove</button>}
           </div>
         </div>
@@ -149,7 +149,7 @@ export function InvoiceGenerator() {
         <fieldset className="space-y-2">
           <legend className="label">Items</legend>
           {draft.items.map((item, index) => (
-            <div key={index} className="grid grid-cols-[1fr_1fr_2rem] gap-2 sm:grid-cols-[1fr_5rem_7rem_2rem]">
+            <div key={index} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_2rem] gap-2 sm:grid-cols-[minmax(0,1fr)_5rem_7rem_2rem]">
               <input className="input col-span-3 sm:col-span-1" placeholder="Description" aria-label={`Item ${index + 1} description`} value={item.description} onChange={(e) => setItem(index, { description: e.target.value })} />
               <input className="input" type="number" min={0} step="any" aria-label={`Item ${index + 1} quantity`} value={item.quantity || ""} placeholder="Qty" onChange={(e) => setItem(index, { quantity: number(e.target.value) })} />
               <input className="input" type="number" min={0} step="any" aria-label={`Item ${index + 1} unit price`} value={item.unitPrice || ""} placeholder="Price" onChange={(e) => setItem(index, { unitPrice: number(e.target.value) })} />
@@ -159,7 +159,7 @@ export function InvoiceGenerator() {
           <button type="button" className="btn-secondary" onClick={() => set({ items: [...draft.items, { description: "", quantity: 1, unitPrice: 0 }] })}><Plus className="size-4" /> Add item</button>
         </fieldset>
 
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <label className="block">
             <span className="label">Discount %</span>
             <input className="input" type="number" min={0} max={100} step="any" value={draft.discount || ""} placeholder="0" onChange={(e) => set({ discount: number(e.target.value, 100) })} />

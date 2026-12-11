@@ -116,11 +116,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <footer className="border-t border-line bg-surface px-4 py-6 text-sm text-muted sm:px-6">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
             <p>OmniDesk. Convert. Create. Extract. Automate.</p>
-            <div className="flex gap-4">
-              <Link href="/tools" className="hover:text-ink">All tools</Link>
-              <Link href="/about" className="hover:text-ink">About</Link>
-              <Link href="/privacy" className="hover:text-ink">Privacy</Link>
-              <Link href="/terms" className="hover:text-ink">Terms</Link>
+            <div className="flex gap-2">
+              <Link href="/tools" className="inline-block px-2 py-2.5 hover:text-ink">All tools</Link>
+              <Link href="/about" className="inline-block px-2 py-2.5 hover:text-ink">About</Link>
+              <Link href="/privacy" className="inline-block px-2 py-2.5 hover:text-ink">Privacy</Link>
+              <Link href="/terms" className="inline-block px-2 py-2.5 hover:text-ink">Terms</Link>
             </div>
           </div>
         </footer>

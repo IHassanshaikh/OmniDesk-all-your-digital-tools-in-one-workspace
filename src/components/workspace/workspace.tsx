@@ -163,7 +163,7 @@ export function Workspace() {
 
       <section>
         <h2 className="mb-2 text-sm font-semibold">Or use a ready-made workflow</h2>
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {PRESETS.map((preset) => (
             <button
               key={preset.title}
