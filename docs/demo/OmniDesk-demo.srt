@@ -1,0 +1,179 @@
+1
+00:00:00,251 --> 00:00:03,856
+Meet OmniDesk: all your digital tools in one workspace.
+
+2
+00:00:04,760 --> 00:00:10,193
+OmniDesk brings more than thirty tools together: images, PDFs, spreadsheets,
+
+3
+00:00:10,193 --> 00:00:15,341
+text recognition, business documents, AI writing and everyday utilities.
+
+4
+00:00:16,251 --> 00:00:18,406
+Search finds the right tool instantly.
+
+5
+00:00:20,317 --> 00:00:25,587
+Every file tool runs inside your browser, so your files never leave your device.
+
+6
+00:00:25,587 --> 00:00:31,517
+Here, two photos are compressed, and OmniDesk shows exactly how much space each one saved.
+
+7
+00:00:32,422 --> 00:00:39,398
+There are also converters between PNG, JPG and WEBP, plus resizing, rotating and flipping.
+
+8
+00:00:41,886 --> 00:00:48,115
+For PDFs, you can merge, split, rotate, turn pages into images, or pull out the text.
+
+9
+00:00:50,711 --> 00:00:55,871
+The page organizer shows previews, so you can reorder, rotate or delete pages,
+
+10
+00:00:55,871 --> 00:00:57,260
+then save a new file.
+
+11
+00:01:01,345 --> 00:01:04,875
+Spreadsheets convert between Excel, CSV and JSON.
+
+12
+00:01:04,875 --> 00:01:08,982
+Leading zeros are kept, and risky formulas are made safe.
+
+13
+00:01:12,049 --> 00:01:16,977
+And text recognition reads printed text from photos or scanned PDFs.
+
+14
+00:01:21,030 --> 00:01:25,768
+The document generator creates invoices, quotes, receipts and purchase orders,
+
+15
+00:01:25,768 --> 00:01:26,982
+with a live preview.
+
+16
+00:01:33,486 --> 00:01:37,603
+Totals use exact arithmetic, and you download a clean PDF.
+
+17
+00:01:40,115 --> 00:01:41,325
+Now the AI features.
+
+18
+00:01:41,325 --> 00:01:45,258
+Before anything is sent to Google Gemini, you tick a consent box,
+
+19
+00:01:45,258 --> 00:01:47,496
+and the app tells you what is shared.
+
+20
+00:01:48,902 --> 00:01:53,172
+The invoice reader pulls out the vendor, dates, line items and totals.
+
+21
+00:01:53,172 --> 00:01:57,990
+You can correct any field, and if the numbers don't add up, OmniDesk warns you.
+
+22
+00:02:02,736 --> 00:02:04,933
+Then export it to Excel with one click.
+
+23
+00:02:07,662 --> 00:02:10,649
+The email writer drafts a message from a few notes.
+
+24
+00:02:15,924 --> 00:02:20,435
+The summarizer turns long text into key points, dates and action items,
+
+25
+00:02:20,435 --> 00:02:21,769
+with a Word download.
+
+26
+00:02:24,729 --> 00:02:29,508
+The rewriter fixes grammar, changes tone, shortens, expands or translates.
+
+27
+00:02:33,291 --> 00:02:36,196
+Now the signature feature: the AI Workspace.
+
+28
+00:02:36,196 --> 00:02:39,563
+Drop in files, and describe the job in plain words.
+
+29
+00:02:42,266 --> 00:02:43,804
+Gemini proposes a plan.
+
+30
+00:02:43,804 --> 00:02:48,218
+Code validates every step before anything runs, and you review it.
+
+31
+00:02:49,130 --> 00:02:53,162
+Then it runs right in your browser, and the results are ready to download.
+
+32
+00:02:55,945 --> 00:02:58,419
+Ready-made workflows cover common jobs.
+
+33
+00:02:58,419 --> 00:03:03,176
+This one reads an invoice, lets you check the fields, builds a spreadsheet,
+
+34
+00:03:03,176 --> 00:03:05,460
+and drafts a payment reminder email.
+
+35
+00:03:10,118 --> 00:03:12,422
+Everyday utilities are included too.
+
+36
+00:03:12,422 --> 00:03:15,302
+A JSON formatter checks and tidies your data.
+
+37
+00:03:17,979 --> 00:03:22,535
+Base64 encodes and decodes text, and the word counter shows words,
+
+38
+00:03:22,535 --> 00:03:24,400
+sentences and reading time.
+
+39
+00:03:27,550 --> 00:03:31,292
+The case converter handles camel case, snake case and more,
+
+40
+00:03:31,292 --> 00:03:34,590
+and the QR code generator makes a code for any link.
+
+41
+00:03:37,731 --> 00:03:38,816
+It works on phones,
+
+42
+00:03:38,816 --> 00:03:43,384
+with a menu drawer and layouts checked down to three hundred twenty pixels wide.
+
+43
+00:03:44,299 --> 00:03:50,527
+OmniDesk is built with Next.js and Gemini, covered by sixty-eight automated tests,
+
+44
+00:03:50,527 --> 00:03:51,514
+and live now.
+
+45
+00:03:51,514 --> 00:03:56,374
+Try it at omni-desk-ten.vercel.app, and find the code on GitHub.
