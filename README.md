@@ -7,6 +7,8 @@
 **All your digital tools in one workspace.**<br/>
 Convert files, edit PDFs, read invoices, write drafts, and describe multi-step jobs in plain language.
 
+**[Try the live demo](https://omni-desk-ten.vercel.app)**
+
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
